@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Private party page: ask search engines not to list it -->
+<meta name="robots" content="noindex, nofollow">
+<title>New Year's Eve 2027 🎆</title>
+<meta name="description" content="You're invited: New Year's Eve party">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎆</text></svg>">
+<style>
+  :root {
+    --bg: #070b1f;
+    --bg2: #12183a;
+    --gold: #f5c76b;
+    --gold2: #ffe3a3;
+    --text: #eef0ff;
+    --muted: #a9afd6;
+    --card: rgba(255,255,255,0.06);
+    --line: rgba(255,255,255,0.12);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--text);
+    background: radial-gradient(ellipse at top, var(--bg2), var(--bg) 70%) fixed;
+    min-height: 100vh;
+    line-height: 1.55;
+  }
+  #fireworks { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+  main { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; padding: 0 20px 60px; }
+
+  header { min-height: 92vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 18px; }
+  .kicker { letter-spacing: .3em; text-transform: uppercase; color: var(--muted); font-size: .85rem; }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.6rem, 9vw, 5.2rem);
+    line-height: 1.05;
+    background: linear-gradient(180deg, var(--gold2), var(--gold));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .sub { font-size: 1.15rem; color: var(--muted); }
+
+  .countdown { display: flex; gap: 12px; margin-top: 12px; flex-wrap: wrap; justify-content: center; }
+  .unit { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 10px; min-width: 82px; backdrop-filter: blur(6px); }
+  .unit b { display: block; font-size: 2.1rem; font-variant-numeric: tabular-nums; color: var(--gold2); }
+  .unit span { font-size: .75rem; text-transform: uppercase; letter-spacing: .15em; color: var(--muted); }
+  .happy { font-size: 2rem; color: var(--gold2); font-family: Georgia, serif; }
+
+  .scroll { margin-top: 26px; color: var(--muted); text-decoration: none; font-size: .9rem; }
+  .scroll:hover { color: var(--gold2); }
+
+  section { margin-top: 28px; }
+  h2 { font-family: Georgia, serif; color: var(--gold); font-size: 1.6rem; margin-bottom: 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; backdrop-filter: blur(6px); }
+  .card .icon { font-size: 1.6rem; }
+  .card h3 { font-size: .8rem; text-transform: uppercase; letter-spacing: .18em; color: var(--muted); margin: 6px 0 4px; }
+  .card p { font-size: 1.05rem; }
+  ul.list { list-style: none; display: grid; gap: 10px; }
+  ul.list li { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; }
+  .btn {
+    display: inline-block; margin-top: 10px; padding: 10px 18px; border-radius: 999px;
+    background: linear-gradient(180deg, var(--gold2), var(--gold)); color: #1a1430;
+    font-weight: 600; text-decoration: none;
+  }
+  .btn:hover { filter: brightness(1.08); }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; margin-top: 50px; }
+
+  @media (prefers-reduced-motion: reduce) { #fireworks { display: none; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<canvas id="fireworks" aria-hidden="true"></canvas>
+
+<main>
+  <header>
+    <div class="kicker">You're invited</div>
+    <h1>New Year's Eve<br>2026 → 2027</h1>
+    <p class="sub">Let's ring in the new year together 🥂</p>
+
+    <div class="countdown" id="countdown" aria-live="polite">
+      <div class="unit"><b id="d">--</b><span>days</span></div>
+      <div class="unit"><b id="h">--</b><span>hours</span></div>
+      <div class="unit"><b id="m">--</b><span>min</span></div>
+      <div class="unit"><b id="s">--</b><span>sec</span></div>
+    </div>
+
+    <a class="scroll" href="#details">Party details ↓</a>
+  </header>
+
+  <!-- ✏️ EDIT THE DETAILS BELOW -->
+  <section id="details">
+    <h2>The details</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">📅</div>
+        <h3>When</h3>
+        <p>Thursday 31 December<br>from 20:00 (8 pm)</p>
+      </div>
+      <div class="card">
+        <div class="icon">📍</div>
+        <h3>Where</h3>
+        <p>[Address to be added]</p>
+        <!-- Replace the link with your Google Maps / OpenStreetMap link -->
+        <a class="btn" href="#" target="_blank" rel="noopener">Open map</a>
+      </div>
+      <div class="card">
+        <div class="icon">👔</div>
+        <h3>Dress code</h3>
+        <p>[e.g. Something sparkly ✨]</p>
+      </div>
+      <div class="card">
+        <div class="icon">🍾</div>
+        <h3>Bring</h3>
+        <p>[e.g. A bottle + good vibes]</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>The plan</h2>
+    <ul class="list">
+      <li>🕗 <b>20:00</b> · Arrivals & aperitivo</li>
+      <li>🍝 <b>21:00</b> · Dinner</li>
+      <li>🎶 <b>22:30</b> · Music & games</li>
+      <li>🎆 <b>00:00</b> · Countdown, bubbly & fireworks</li>
+      <li>💃 <b>After</b> · We dance until we can't</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Questions?</h2>
+    <div class="card">
+      <p>Message [your name] at [phone / WhatsApp].</p>
+    </div>
+  </section>
+
+  <footer>See you there! 🎉</footer>
+</main>
+
+<script>
+// ---- Countdown to midnight, 1 January 2027, Italian time (CET = UTC+1) ----
+const target = new Date("2027-01-01T00:00:00+01:00").getTime();
+const el = id => document.getElementById(id);
+const pad = n => String(n).padStart(2, "0");
+let celebrated = false;
+
+function tick() {
+  const diff = target - Date.now();
+  if (diff <= 0) {
+    if (!celebrated) {
+      celebrated = true;
+      el("countdown").innerHTML = '<div class="happy">🎉 Happy New Year 2027! 🎉</div>';
+      party = true;
+    }
+    return;
+  }
+  el("d").textContent = Math.floor(diff / 864e5);
+  el("h").textContent = pad(Math.floor(diff / 36e5) % 24);
+  el("m").textContent = pad(Math.floor(diff / 6e4) % 60);
+  el("s").textContent = pad(Math.floor(diff / 1e3) % 60);
+}
+tick();
+setInterval(tick, 1000);
+
+// ---- Fireworks (light background effect; heavier after midnight) ----
+const cv = el("fireworks"), cx = cv.getContext("2d");
+let W, H, particles = [], rockets = [], party = false;
+function resize() { W = cv.width = innerWidth * devicePixelRatio; H = cv.height = innerHeight * devicePixelRatio; }
+addEventListener("resize", resize); resize();
+
+const colors = ["#f5c76b", "#ffe3a3", "#ff7eb6", "#7ee0ff", "#b69cff", "#ffffff"];
+function launch() {
+  rockets.push({ x: Math.random() * W * 0.8 + W * 0.1, y: H, vy: -(H / 90) * (0.8 + Math.random() * 0.35), ty: H * (0.15 + Math.random() * 0.35), c: colors[Math.random() * colors.length | 0] });
+}
+function burst(x, y, c) {
+  const n = 60 + (Math.random() * 40 | 0), sp = W / 450;
+  for (let i = 0; i < n; i++) {
+    const a = Math.random() * Math.PI * 2, v = Math.random() * sp + sp * 0.3;
+    particles.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, life: 1, c });
+  }
+}
+function frame() {
+  cx.globalCompositeOperation = "destination-out";
+  cx.fillStyle = "rgba(0,0,0,0.22)";
+  cx.fillRect(0, 0, W, H);
+  cx.globalCompositeOperation = "lighter";
+
+  if (Math.random() < (party ? 0.12 : 0.015)) launch();
+
+  rockets = rockets.filter(r => {
+    r.y += r.vy;
+    cx.fillStyle = r.c; cx.fillRect(r.x, r.y, 2 * devicePixelRatio, 6 * devicePixelRatio);
+    if (r.y <= r.ty) { burst(r.x, r.y, r.c); return false; }
+    return true;
+  });
+  particles = particles.filter(p => {
+    p.x += p.vx; p.y += p.vy; p.vy += W / 40000; p.vx *= 0.985; p.vy *= 0.985; p.life -= 0.012;
+    cx.globalAlpha = Math.max(p.life, 0);
+    cx.fillStyle = p.c;
+    cx.beginPath(); cx.arc(p.x, p.y, 1.6 * devicePixelRatio, 0, 6.283); cx.fill();
+    cx.globalAlpha = 1;
+    return p.life > 0;
+  });
+  requestAnimationFrame(frame);
+}
+frame();
+</script>
+</body>
+</html>
