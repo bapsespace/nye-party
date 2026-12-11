@@ -99,6 +99,11 @@ const IT = {
   "info.weather.h": "Meteo",
   "info.weather": "Dopo il tramonto si scende ben sotto lo zero. Portate un cappotto serio per i fuochi.",
 
+  "nav.pay": "Quota",
+  "pay.eyebrow": "07 · Quota",
+  "pay.title": "La tua quota",
+  "pay.lede": "Una sola quota copre cena e bevande per tutta la notte. Un clic, con qualsiasi carta o conto PayPal.",
+  "pay.btn": "Paga con PayPal",
   "footer.credits": "Immagini della mappa: <a href=\"https://s2maps.eu\" target=\"_blank\" rel=\"noopener\">Sentinel-2 cloudless di EOX</a> (contiene dati Copernicus Sentinel 2024 modificati) · Rilievo: Mapzen / AWS Open Data"
 };
 
