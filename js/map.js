@@ -101,7 +101,10 @@
     pin.className = "pin";
     pin.href = GMAPS; pin.target = "_blank"; pin.rel = "noopener";
     pin.setAttribute("aria-label", "Directions in Google Maps");
-    pin.innerHTML = '<span class="pin-label">The Residence</span>';
+    pin.innerHTML = '<span class="pin-label"></span>';
+    const pinLabel = () => { pin.firstChild.textContent = I18N.t("loc.pin", "The Residence"); };
+    pinLabel();
+    document.addEventListener("langchange", pinLabel);
     new maplibregl.Marker({ element: pin, anchor: "center", opacityWhenCovered: "1" }).setLngLat(HOUSE).addTo(map);
 
     // Peak labels

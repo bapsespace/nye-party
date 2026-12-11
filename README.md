@@ -5,6 +5,7 @@ Static site, no build step. Hosted free on GitHub Pages: https://bapsespace.gith
 ## Files
 - `index.html`: all content (sections: hero countdown, residence, gallery, evening timeline, dinner, cellar, location map, info)
 - `css/style.css`: design (black/white, champagne accent `--gold`, Inter + Cormorant Garamond)
+- `js/i18n.js`: English/Italian switch. English text is in `index.html` (`data-i18n` keys), Italian in this file. `?lang=it` in the link opens Italian
 - `js/main.js`: countdown, nav, scroll reveals, snow, photo/video slots
 - `js/map.js`: 3D terrain maps (MapLibre GL; Sentinel-2 imagery by EOX + AWS Terrarium elevation, no API key)
 - `media/`: optimised photos/videos used by the site

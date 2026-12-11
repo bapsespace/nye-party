@@ -79,6 +79,14 @@ em { font-family: var(--serif); font-style: italic; font-weight: 300; }
 .nav-links { display: flex; gap: 30px; }
 .nav-links a { text-decoration: none; font-size: .7rem; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; opacity: .8; transition: opacity .2s; }
 .nav-links a:hover { opacity: 1; }
+.nav-right { position: relative; z-index: 2; display: flex; align-items: center; gap: 26px; }
+.lang { display: flex; align-items: center; gap: 8px; font-size: .68rem; color: rgba(255,255,255,.35); }
+.lang button {
+  background: none; border: 0; cursor: pointer; padding: 4px 2px; color: rgba(255,255,255,.5);
+  font: 500 .68rem var(--sans); letter-spacing: .2em; transition: color .2s;
+}
+.lang button:hover { color: var(--white); }
+.lang button[aria-pressed="true"] { color: var(--gold); }
 .nav-toggle { display: none; background: none; border: 0; width: 30px; height: 20px; position: relative; cursor: pointer; }
 .nav-toggle span { position: absolute; left: 0; right: 0; height: 1.5px; background: var(--white); transition: transform .3s var(--ease), top .3s var(--ease); }
 .nav-toggle span:first-child { top: 5px; }

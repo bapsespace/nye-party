@@ -8,12 +8,11 @@ const pad = n => String(n).padStart(2, "0");
 function tick() {
   const diff = TARGET - Date.now();
   if (diff <= 0) {
+    // Set every second so it follows a language switch too
     const cd = $("countdown");
-    if (!cd.classList.contains("done")) {
-      cd.classList.add("done");
-      cd.textContent = "Happy New Year 2027";
-      $("heroSub").textContent = "Val di Fassa · 01 · 01 · 2027";
-    }
+    cd.classList.add("done");
+    cd.textContent = I18N.t("cd.done", "Happy New Year 2027");
+    $("heroSub").textContent = "Val di Fassa · 01 · 01 · 2027";
     return;
   }
   $("cdD").textContent = pad(Math.floor(diff / 864e5));
@@ -48,7 +47,9 @@ function placeholder(el) {
   const ph = document.createElement("div");
   ph.className = "ph";
   ph.textContent = el.dataset.placeholder || "Photo";
+  if (el.dataset.ph) ph.dataset.i18n = el.dataset.ph;
   el.replaceWith(ph);
+  if (ph.dataset.i18n) I18N.register(ph);
 }
 document.querySelectorAll("img[data-media]").forEach(img => {
   if (img.complete && img.naturalWidth === 0) placeholder(img);
