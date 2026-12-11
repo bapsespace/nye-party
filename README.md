@@ -1,7 +1,19 @@
-# NYE Party 2026 → 2027
+# NYE Party 2026 → 2027 · Val di Fassa
 
-Single-page invite site (`index.html`, no build step). Hosted free on GitHub Pages.
+Static site, no build step. Hosted free on GitHub Pages: https://bapsespace.github.io/nye-party/
 
-- Edit the details in `index.html` (look for the `✏️ EDIT THE DETAILS BELOW` comment and the `[...]` placeholders).
-- Publish changes: `git commit -am "update" && git push`. The live site updates within about a minute.
-- Preview locally: `python3 -m http.server 8790` in this folder, then open http://127.0.0.1:8790
+## Files
+- `index.html`: all content (sections: hero countdown, residence, gallery, evening timeline, dinner, cellar, location map, info)
+- `css/style.css`: design (black/white, champagne accent `--gold`, Inter + Cormorant Garamond)
+- `js/main.js`: countdown, nav, scroll reveals, snow, photo/video slots
+- `js/map.js`: 3D terrain maps (MapLibre GL; Sentinel-2 imagery by EOX + AWS Terrarium elevation, no API key)
+- `media/`: optimised photos/videos used by the site
+
+## Photos and videos
+Raw files go in `~/Desktop/NYE Party media/`. They get resized/compressed into `media/` with the slot names
+used in `index.html` (`house-hero.jpg`, `gallery-1..6.jpg`, `cellar.jpg`, `dinner.mp4`).
+A missing file shows an elegant placeholder instead.
+
+## Preview and publish
+- Preview: `python3 -m http.server 8790 --bind 127.0.0.1` in this folder, open http://127.0.0.1:8790
+- Publish: `git commit -am "update" && git push` (live in about a minute)
