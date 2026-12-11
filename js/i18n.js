@@ -19,7 +19,7 @@ const IT = {
   "cd.minutes": "Minuti",
   "cd.seconds": "Secondi",
   "cd.done": "Buon Anno 2027",
-  "hero.sub": "31 · 12 · 2026 &nbsp;—&nbsp; Dalle 20:00",
+  "hero.sub": "31 · 12 · 2026",
   "cta.evening": "La Serata",
   "cta.directions": "Indicazioni",
 
@@ -78,10 +78,10 @@ const IT = {
   "cel.after": "Dopo",
   "cel.grappa": "Grappa e amari di montagna",
 
-  "loc.eyebrow": "05 · Dove",
+  "loc.eyebrow": "Dove",
   "loc.title": "Val di Fassa, Dolomiti",
   "loc.lede": "Trascina per guardarti intorno. Tocca il punto per le indicazioni.",
-  "loc.card": "La Residenza",
+  "loc.card": "La casa",
   "loc.reset": "Ripristina vista",
   "loc.pin": "La Residenza",
 
