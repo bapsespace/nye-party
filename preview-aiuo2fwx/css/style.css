@@ -312,12 +312,9 @@ em { font-family: var(--serif); font-style: italic; font-weight: 300; }
 .dress svg { fill: none; stroke: var(--gold); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .dress svg .thin { stroke-width: .9; opacity: .7; }
 .dress svg .dot { fill: var(--gold); stroke: none; }
-.fig { width: clamp(120px, 22vw, 210px); height: auto; }
-.reveal.in .fig path, .reveal.in .fig circle { stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 2.6s var(--ease) forwards; }
-@keyframes draw { to { stroke-dashoffset: 0; } }
+.dress-figures img { width: min(520px, 86vw); height: auto; opacity: .95; }
 .dress-icons { display: flex; justify-content: center; flex-wrap: wrap; gap: 28px 56px; margin-top: clamp(40px, 6vw, 70px); padding-top: 36px; border-top: 1px solid var(--line); }
 .dress-icons ul { list-style: none; display: flex; gap: 18px; }
 .dress-icons li svg { width: 52px; height: 52px; }
 .dress-icons .no svg { stroke: var(--muted); opacity: .6; }
 .dress-icons .no .x { stroke: #c96a5a; stroke-width: 2; opacity: 1; }
-@media (prefers-reduced-motion: reduce) { .reveal.in .fig path, .reveal.in .fig circle { animation: none; stroke-dashoffset: 0; } }
