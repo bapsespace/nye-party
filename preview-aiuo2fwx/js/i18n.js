@@ -11,6 +11,10 @@ const IT = {
   "nav.cellar": "Cantina",
   "nav.location": "Dove",
   "nav.info": "Info",
+  "nav.dress": "Dress code",
+  "dress.eyebrow": "06 · Dress code",
+  "dress.title": "Elegante",
+  "dress.aria": "Abito da sera e tacchi, completo con camicia e cravatta",
 
   "hero.eyebrow": "Val di Fassa · Dolomiti · 1.500 m",
   "hero.title": "Capodanno",
@@ -85,7 +89,7 @@ const IT = {
   "loc.reset": "Ripristina vista",
   "loc.pin": "La Residenza",
 
-  "info.eyebrow": "06 · Informazioni",
+  "info.eyebrow": "07 · Informazioni",
   "info.title": "Prima di venire",
   "info.dress": "Elegante. Black tie facoltativo, scarpe calde per uscire a mezzanotte.",
   "info.travel.h": "Come arrivare",
@@ -100,7 +104,7 @@ const IT = {
   "info.weather": "Dopo il tramonto si scende ben sotto lo zero. Portate un cappotto serio per i fuochi.",
 
   "nav.pay": "Quota",
-  "pay.eyebrow": "07 · Quota",
+  "pay.eyebrow": "08 · Quota",
   "pay.title": "La tua quota",
   "pay.lede": "Una sola quota copre cena e bevande per tutta la notte. Un clic, con qualsiasi carta o conto PayPal.",
   "pay.btn": "Paga con PayPal",
