@@ -297,7 +297,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 300; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
-  .snow { display: none; }
+  .snow, .snow-bg { display: none; }
   .pin::after, .scroll-cue span { animation: none; }
 }
 
@@ -310,3 +310,6 @@ em { font-family: var(--serif); font-style: italic; font-weight: 300; }
 .dress .section-head h2 { font-family: var(--serif); font-weight: 300; }
 .dress-figures { display: flex; justify-content: center; gap: clamp(10px, 6vw, 80px); }
 .dress-figures img { width: min(520px, 86vw); height: auto; opacity: .95; }
+
+/* ---------- page-wide background snow (behind everything) ---------- */
+.snow-bg { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: -1; pointer-events: none; }

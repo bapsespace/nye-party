@@ -105,3 +105,43 @@ document.querySelectorAll("video[data-media]").forEach(async video => {
     requestAnimationFrame(draw);
   }
 })();
+
+// ---------- Slow background snow over the whole page ----------
+(function bgSnow() {
+  const cv = $("snowBg");
+  if (!cv || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const cx = cv.getContext("2d");
+  const dpr = Math.min(devicePixelRatio || 1, 2);
+  let W = 0, H, flakes = [];
+  const resize = () => {
+    const w = innerWidth * dpr;
+    H = cv.height = innerHeight * dpr;
+    if (w === W && flakes.length) return; // phone address bar: keep the flakes
+    W = cv.width = w;
+    const n = Math.round((innerWidth * innerHeight) / 14000);
+    flakes = Array.from({ length: n }, () => ({
+      x: Math.random() * W, y: Math.random() * H,
+      r: (Math.random() * 1.5 + .8) * dpr,
+      v: (Math.random() * .25 + .12) * dpr,
+      d: Math.random() * Math.PI * 2,
+      a: Math.random() * .35 + .3
+    }));
+  };
+  resize();
+  addEventListener("resize", resize);
+  function draw(t) {
+    if (!document.hidden) {
+      cx.clearRect(0, 0, W, H);
+      cx.fillStyle = "#fff";
+      for (const f of flakes) {
+        f.y += f.v;
+        f.x += Math.sin(t / 3200 + f.d) * .2 * dpr;
+        if (f.y > H + 4) { f.y = -4; f.x = Math.random() * W; }
+        cx.globalAlpha = f.a;
+        cx.beginPath(); cx.arc(f.x, f.y, f.r, 0, 6.283); cx.fill();
+      }
+    }
+    requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+})();
