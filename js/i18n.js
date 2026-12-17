@@ -11,6 +11,9 @@ const IT = {
   "nav.cellar": "Cantina",
   "nav.location": "Dove",
   "nav.info": "Info",
+  "nav.dress": "Dress code",
+  "dress.eyebrow": "Dress code",
+  "dress.title": "Elegante",
 
   "hero.eyebrow": "Val di Fassa · Dolomiti · 1.500 m",
   "hero.title": "Capodanno",

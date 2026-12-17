@@ -300,3 +300,9 @@ em { font-family: var(--serif); font-style: italic; font-weight: 300; }
   .snow { display: none; }
   .pin::after, .scroll-cue span { animation: none; }
 }
+
+/* ---------- dress code ---------- */
+.dress { padding: clamp(60px, 8vw, 120px) var(--pad); max-width: 1200px; margin: 0 auto; text-align: center; }
+.dress .section-head h2 { font-family: var(--serif); font-weight: 300; }
+.dress-figures { display: flex; justify-content: center; }
+.dress-figures img { width: min(520px, 86vw); height: auto; opacity: .95; }
