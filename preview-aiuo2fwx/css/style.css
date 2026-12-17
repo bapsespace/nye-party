@@ -309,12 +309,4 @@ em { font-family: var(--serif); font-style: italic; font-weight: 300; }
 .dress { padding: clamp(60px, 8vw, 120px) var(--pad); max-width: 1200px; margin: 0 auto; text-align: center; }
 .dress .section-head h2 { font-family: var(--serif); font-weight: 300; }
 .dress-figures { display: flex; justify-content: center; gap: clamp(10px, 6vw, 80px); }
-.dress svg { fill: none; stroke: var(--gold); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-.dress svg .thin { stroke-width: .9; opacity: .7; }
-.dress svg .dot { fill: var(--gold); stroke: none; }
 .dress-figures img { width: min(520px, 86vw); height: auto; opacity: .95; }
-.dress-icons { display: flex; justify-content: center; flex-wrap: wrap; gap: 28px 56px; margin-top: clamp(40px, 6vw, 70px); padding-top: 36px; border-top: 1px solid var(--line); }
-.dress-icons ul { list-style: none; display: flex; gap: 18px; }
-.dress-icons li svg { width: 52px; height: 52px; }
-.dress-icons .no svg { stroke: var(--muted); opacity: .6; }
-.dress-icons .no .x { stroke: #c96a5a; stroke-width: 2; opacity: 1; }
